@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Rishika | Data Analyst</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet" />
+  <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
+  <link rel="stylesheet" href="css/animate.css" />
+  <link rel="stylesheet" href="css/owl.carousel.min.css" />
+  <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+  <link rel="stylesheet" href="css/magnific-popup.css" />
+  <link rel="stylesheet" href="css/aos.css" />
+  <link rel="stylesheet" href="css/ionicons.min.css" />
+  <link rel="stylesheet" href="css/flaticon.css" />
+  <link rel="stylesheet" href="css/icomoon.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    /* --- Fix header overlap & anchor jumps --- */
+    :root { --nav-h: 72px; }
+    body { padding-top: var(--nav-h); }
+    .hero { padding-top: var(--nav-h); }
+    section[id] { scroll-margin-top: calc(var(--nav-h) + 12px); }
+    @media (max-width: 991px){ :root { --nav-h: 56px; } }
+
+    /* --- About photo: perfect circle & centered --- */
+    /* remove any left margin from template */
+    .about-mf .about-img img { margin-left: 0 !important; }
+    #about-section .about-img img{
+      width:260px; height:260px; object-fit:cover; border-radius:50%;
+      display:block; margin:0 auto;
+    }
+    #about-section .img-about{ display:grid; align-content:center; min-height:360px; }
+
+    /* --- Same height for all project thumbnails --- */
+    .block-20{ display:block; width:100%; height:220px; background-size:cover; background-position:center; border-radius:10px; overflow:hidden; }
+
+    /* --- Visible focus (keyboard) --- */
+    a:focus-visible, button:focus-visible{ outline:3px solid #ffbd39; outline-offset:3px; }
+
+    /* keep your existing extras */
+    .skill-mf .progress{ margin:.5rem 0 1.2rem 0; border-radius:0; height:.7rem; }
+    .skill-mf .progress .progress-bar{ height:.7rem; background-color:#ffbd39; }
+
+    /* typing effect (unchanged) */
+    #typing-animation{ position:relative; font-size:30px; font-weight:bold; color:#fff; overflow:hidden; white-space:nowrap; animation:typing 3s steps(20,end) infinite; }
+    #typing-animation:before{ content:""; top:0; left:0; width:0; height:100%; background-color:#ccc; animation:typing-cursor .5s ease-in-out infinite; }
+    @keyframes typing{ from{width:0} to{width:100%} }
+    @keyframes typing-cursor{ from{width:5px} to{width:0} }
+
+    /* image zoom on hover */
+    .zoom-effect{ overflow:hidden; transition:transform .3s ease-out; }
+    .zoom-effect:hover{ transform:scale(1.1); }
+  </style>
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Rishika Annu</a>
+      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="oi oi-menu">Menu</span>
+      </button>
+      <div class="collapse navbar-collapse" id="ftco-nav">
+        <ul class="navbar-nav nav ml-auto">
+          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
+          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home-section" class="hero">
+    <div class="home-slider owl-carousel">
+      <div class="slider-item">
+        <div class="overlay"></div>
+        <div class="container">
+          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
+            <div class="one-third js-fullheight order-md-last img" style="background-image:url(images/bg_1.png);"><div class="overlay"></div></div>
+            <div class="one-forth d-flex align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+              <div class="text">
+                <span class="subheading">Hello!</span>
+                <h1 class="mb-4 mt-3">I'm <span>Rishika Annu</span></h1>
+                <h2 class="text-light">Transforming data into actionable insights</h2>
+                <span id="typing-animation"></span>
+                <script>
+                  const typingAnimationElement=document.getElementById('typing-animation');
+                  const typingTexts=['Business Intelligence Analyst  ', 'Data Analyst  ', 'Power BI Developer  '];
+                  function playTypingAnimation(text){
+                    for(let i=0;i<text.length;i++){
+                      setTimeout(()=>{ typingAnimationElement.textContent+=text[i]; }, i*200);
+                    }
+                    setTimeout(()=>{
+                      typingAnimationElement.textContent='';
+                      playTypingAnimation(typingTexts[(typingTexts.indexOf(text)+1)%typingTexts.length]);
+                    }, text.length*200);
+                  }
+                  playTypingAnimation(typingTexts[0]);
+                </script>
+
+                <br/><br/>
+                <p>
+                  <a href="https://www.linkedin.com/in/a-rishika/" target="_blank" rel="noopener noreferrer" class="btn btn-primary py-3 px-4">LinkedIn</a>
+                  <a href="https://github.com/RishikaAnnu99" class="btn btn-white btn-outline-white py-3 px-4">My works</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!--/slider-item-->
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+    <div class="container">
+      <div class="row">
+        <div class="row d-flex align-items-stretch">
+          <div class="col-md-6 col-lg-5 d-flex">
+            <div class="img-about img d-flex align-items-stretch">
+              <div class="overlay">
+                <div class="row">
+                  <div class="col-sm-6 col-md-5">
+                    <div class="about-img">
+                      <img src="images/about-me.png" class="img-fluid b-shadow-a" alt="Rishika Annu profile photo" />
+                    </div>
+                  </div>
+                  <div class="col-sm-6 col-md-7">
+                    <div class="about-info">
+                      <p><span class="title-s">Name: </span> <span>Rishika Annu</span></p>
+                      <p><span class="title-s">Job Role: </span> <span>Business Intelligence Analyst</span></p>
+                      <p><span class="title-s">Experience: </span> <span>3 Years</span></p>
+                      <p><span class="title-s">Address: </span> <span>United States</span></p>
+                    </div>
+                  </div>
+                </div>
+                <ul class="about-info mt-4 px-md-0 px-2">
+                  <h3>Skills</h3>
+                  <li class="d-flex"><span>BI & Visualization:</span> <span>Power BI, Tableau, AWS QuickSight</span></li>
+                  <li class="d-flex"><span>Databases:</span> <span>SQL Server, Snowflake, Redshift, Oracle, PostgreSQL</span></li>
+                  <li class="d-flex"><span>ETL & Data Engineering:</span> <span>Azure Data Factory (ADF), HVR, DBT, SSIS, Airflow, Python (Pandas, NumPy)</span></li>
+                  <li class="d-flex"><span>Cloud Platforms:</span> <span>Azure, AWS (S3, EC2, IAM)</span></li>
+                  <li class="d-flex"><span>Tools</span> <span>Epic, Clarity, SSMS, Git, JIRA, Excel, PowerPoint</span></li>
+                  <li class="d-flex"><span>Foundations:</span> <span>Data Modeling, QA & Testing, Change Data Capture (CDC), SDLC</span></li>
+
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+            <div class="row justify-content-start pb-3">
+              <div class="col-md-12 heading-section ftco-animate">
+                <h1 class="big">About</h1>
+                <h2 class="mb-4">About Me</h2>
+                <p>Business Intelligence Analyst with 3+ years of experience transforming healthcare and finance data into validated, analytics-ready models. Skilled in SQL, Power BI, Snowflake, Azure Data Factory, and Python (Pandas, NumPy). Passionate about building automated data pipelines and interactive dashboards that drive decision-making and operational efficiency.</p>
+                <ul class="about-info mt-4 px-md-0 px-2">
+                  <li class="d-flex"><span>Profile:</span> <span>Computer Science &amp; Engineering</span></li>
+                  <li class="d-flex"><span>Education:</span> <span>Bachelor of Computer Science</span></li>
+                  <li class="d-flex"><span>Interest:</span> <span>Traveling, Networking, Baking</span></li>
+                </ul>
+              </div>
+            </div>
+          </div><!--/right-->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section class="ftco-section ftco-no-pb" id="resume-section">
+    <div class="container">
+      <div class="row justify-content-center pb-5">
+        <div class="col-md-10 heading-section text-center ftco-animate">
+          <h1 class="big big-2">Resume</h1>
+          <h2 class="mb-4">Resume</h2>
+          <p> Data and Business Intelligence Analyst with 3+ years of experience working across healthcare and financial domains — transforming raw data into analytics-ready models and building dashboards that drive decisions.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <h1 class="big-4">Education</h1>
+        <div class="underline"></div>
+      </div>
+      <br />
+
+      <div class="row">
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">2022–2023</span>
+            <h2>Master's in Computer Science</h2>
+            <span class="position">University of North Carolina at Charlotte</span>
+            <p class="mt-4">CGPA: 3.8/4.0<br/>Coursework: Algorithms and Data Structures, Visual Analytics, Software System Design and Implementation, Cloud Computing, Big Data Analytics.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">2016–2020</span>
+            <h2>Bachelor of Technology</h2>
+            <span class="position">J.B. Institute of Engineering & Technology</span>
+            <p class="mt-4">CGPA: 8.0/10</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <h1 class="big-4">Experience</h1>
+        <div class="underline"></div>
+      </div>
+      <br />
+
+      <div class="row">
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">Feb 2024 – Present</span>
+            <h2>Business Intelligence Analyst</h2>
+            <span class="position">Advocate Health (Remote, USA)</span>
+            <ul class="mt-4">
+              <li>Migrated enterprise data pipelines from SQL Server to Snowflake, improving data accessibility and refresh time by 40%.</li>
+              <li>Developed Azure Data Factory pipelines and DBT models for patient and claims data across multiple zones.</li>
+              <li>Built Power BI dashboards for migration tracking and executive insights, improving leadership visibility.</li>
+              <li>Integrated RESTful APIs to improve data retrieval speed by ~15%.</li>
+              <li>Implemented automated validation using row-level comparisons between source and target systems.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">Apr 2021 – Aug 2022</span>
+            <h2>Data Analyst</h2>
+            <span class="position">Accenture – Client: Prudential Financial (India / Remote)</span>
+            <ul class="mt-4">
+              <li>Developed Power BI reports tracking 20+ KPIs to support underwriting and claims optimization.</li>
+              <li>Automated recurring Excel VBA reports, reducing manual effort by 25%.</li>
+              <li>Built SQL-based dashboards and performed QA validation improving accuracy by 20%.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="resume-wrap ftco-animate">
+            <span class="date">Jul 2019 – Mar 2021</span>
+            <h2>Data Analyst</h2>
+            <span class="position">Sukshi Technology Innovation Private Limited</span>
+            <ul class="mt-4">
+              <li>Created Python and SQL pipelines for data validation and cleansing, cutting manual checks by 28%.</li>
+              <li>Built Power BI dashboards integrated with Snowflake and AWS Glue for process monitoring.</li>
+              <li>Optimized SQL queries, reducing report latency by 35%.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <br /><br />
+      <div class="row justify-content-center mt-5">
+        <div class="col-md-6 text-center ftco-animate">
+          <p><a href="RishikaAnnu_BusinessIntelligenceAnalyst_Resume.pdf" download class="btn btn-primary py-4 px-5">Download Resume</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="ftco-section" id="project-section">
+  <div class="container">
+    <div class="row justify-content-center mb-5 pb-5">
+      <div class="col-md-7 heading-section text-center ftco-animate">
+        <h1 class="big big-2">Projects</h1>
+        <h2 class="mb-4">Featured Projects</h2>
+        <p>A few of my favorite data and analytics projects—covering predictive modeling, data visualization, and automation.</p>
+      </div>
+    </div>
+
+    <div class="row d-flex">
+
+      <!-- Project 1: Airline Recommendation System -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://github.com/RishikaAnnu99/Airline-Recommendation-System" class="block-20 zoom-effect" style="background-image:url('images/proj_airline.jpg');"></a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="https://github.com/RishikaAnnu99/Airline-Recommendation-System">Airline Recommendation System</a></h3>
+            <ul style="padding-left: 18px;">
+              <li>Built an NLP model that predicts airline sentiment from 3.8K reviews with around 80% accuracy.</li>
+              <li>Cleaned and tokenized text data using NLTK and TF-IDF for feature extraction.</li>
+              <li>Compared Random Forest and CNN models for optimal accuracy and interpretability.</li>
+              <li>Deployed a Flask web interface for users to test custom reviews in real time.</li>
+              <li>Visualized sentiment trends to identify top factors behind passenger satisfaction.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: AWS Cloud Provisioning using JSON -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://github.com/RishikaAnnu99/AWS-Cloud-Provisioning-using-JSON" class="block-20 zoom-effect" style="background-image:url('images/proj_aws.jpg');"></a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="https://github.com/RishikaAnnu99/AWS-Cloud-Provisioning-using-JSON">AWS Cloud Provisioning using JSON</a></h3>
+            <ul style="padding-left: 18px;">
+              <li>Automated the setup of WordPress and MySQL on AWS using CloudFormation JSON templates.</li>
+              <li>Eliminated manual provisioning by implementing Infrastructure as Code (IaC).</li>
+              <li>Configured EC2, RDS, and IAM with secure parameters for fast and reliable deployments.</li>
+              <li>Added rollback mechanisms to handle configuration errors gracefully.</li>
+              <li>Reduced setup time from hours to minutes while maintaining compliance and consistency.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3: Healthcare BI Analytics -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://github.com/RishikaAnnu99/BI_HelathcareAnalytics" class="block-20 zoom-effect" style="background-image:url('images/proj_healthcare.jpg');"></a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="https://github.com/RishikaAnnu99/BI_HelathcareAnalytics">Healthcare BI Analytics</a></h3>
+            <ul style="padding-left: 18px;">
+              <li>Processed raw patient and visit data using Python and Pandas to create analytics-ready datasets.</li>
+              <li>Transformed monthly enrollment records into continuous coverage spans.</li>
+              <li>Aggregated outpatient visits and identified high-utilization patterns across patients.</li>
+              <li>Exported clean CSV outputs for integration into BI dashboards and reports.</li>
+              <li>Delivered actionable insights that improved reporting accuracy and healthcare data transparency.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4: Olympics Medal Prediction Analysis -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://github.com/RishikaAnnu99/olympics-medal-prediction-analysis" class="block-20 zoom-effect" style="background-image:url('images/proj_olympics.jpg');"></a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="https://github.com/RishikaAnnu99/olympics-medal-prediction-analysis">Olympics Medal Prediction Analysis</a></h3>
+            <ul style="padding-left: 18px;">
+              <li>Analyzed 120 years of Olympic history merged with GDP and population data from Kaggle.</li>
+              <li>Performed data cleaning, EDA, and forecasting using Python (Pandas, Matplotlib, Seaborn).</li>
+              <li>Identified economic and demographic indicators that influence medal outcomes.</li>
+              <li>Designed a Tableau dashboard to visualize medal trends and overperforming countries.</li>
+              <li>Predicted medal distributions with ~85% accuracy, highlighting underdog success stories.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5: Walmart Sales Forecasting -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://github.com/RishikaAnnu99/Walmart-Sales-Forecast" class="block-20 zoom-effect" style="background-image:url('images/proj_walmart.jpg');"></a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="https://github.com/RishikaAnnu99/Walmart-Sales-Forecast">Walmart Sales Forecasting (ARIMA)</a></h3>
+            <ul style="padding-left: 18px;">
+              <li>Used ARIMA modeling with Python (pmdarima) to forecast Walmart’s weekly sales trends.</li>
+              <li>Loaded and cleaned Kaggle datasets to prepare time-series inputs.</li>
+              <li>Optimized model parameters automatically for better short-term accuracy.</li>
+              <li>Visualized historical vs. predicted sales trends for 12-week forecasts.</li>
+              <li>Provided a scalable framework for retail demand forecasting and inventory planning.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+    <div class="container">
+      <div class="row justify-content-center mb-5 pb-3">
+        <div class="col-md-7 heading-section text-center ftco-animate">
+          <h1 class="big big-2">Contact</h1>
+          <h2 class="mb-4">Contact Me</h2>
+          <p>Below are the details to reach out to me!</p>
+        </div>
+      </div>
+
+      <div class="row d-flex contact-info mb-5">
+        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          <div class="align-self-stretch box p-4 text-center">
+            <div class="icon d-flex align-items-center justify-content-center"><span class="icon-map-signs"></span></div>
+            <h3 class="mb-4">Address</h3>
+            <p>United States</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          <div class="align-self-stretch box p-4 text-center">
+            <div class="icon d-flex align-items-center justify-content-center"><span class="icon-phone2"></span></div>
+            <h3 class="mb-4">Contact Number</h3>
+            <p><a href="tel:+19803820619">+1 980 382 0619</a></p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          <div class="align-self-stretch box p-4 text-center">
+            <div class="icon d-flex align-items-center justify-content-center"><span class="icon-paper-plane"></span></div>
+            <h3 class="mb-4">Email Address</h3>
+            <p><a href="mailto:rishikaannu99@gmail.com">rishikaannu99@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          <div class="align-self-stretch box p-4 text-center">
+            <div class="icon d-flex align-items-center justify-content-center"><span class="icon-globe"></span></div>
+            <h3 class="mb-4">Download Resume</h3>
+            <p><a href="/Rishika_Annu_Resume.pdf" download>Resume (PDF)</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-md-7 ftco-animate text-center">
+          <h2>Have a<span> Question? </span>
+            <a href="https://forms.gle/bdvxgCBzJewvjcVC9" class="btn btn-primary py-3 px-5">Click Here</a>
+          </h2>
+        </div>
+      </div>
+
+      <ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+        <li class="ftco-animate normal-txt">Find me on</li>
+        <li class="ftco-animate">
+          <a href="https://www.linkedin.com/in/a-rishika/" target="_blank" rel="noopener noreferrer">
+            <span class="icon-linkedin"></span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="ftco-footer ftco-section">
+    <div class="container">
+      <div class="row"><div class="col-md-12 text-center">
+        <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+          All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by
+          <a href="https://colorlib.com" target="_blank" rel="noopener noreferrer">Rishika Annu</a></p>
+      </div></div>
+    </div>
+  </footer>
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen">
+    <svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
